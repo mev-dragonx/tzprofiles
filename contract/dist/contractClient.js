@@ -15,7 +15,7 @@ exports.ContractClient = void 0;
 const signer_1 = require("@taquito/signer");
 const taquito = require("@taquito/taquito");
 const tzip16 = require("@taquito/tzip16");
-const common_1 = require("../common");
+const contract_1 = require("./contract");
 const axios_1 = require("axios");
 // Magic Number controlling how long to wait before confirming success.
 // Seems to be an art more than a science, 3 was suggested by a help thread.
@@ -265,7 +265,7 @@ class ContractClient {
             metadataBigMap.set("", tzip16.char2Bytes("https://tzprofiles.com/tzip016_metadata.json"));
             let originationOp, contractAddress;
             let args = {
-                code: common_1.contract,
+                code: contract_1.contract,
                 storage: {
                     claims: contentList,
                     contract_type: this.contractType,
