@@ -10,7 +10,6 @@
 
 <div class="table-font">
   <h1>Twitter Verification Public Tweet :: tweetId</h1>
-  <!-- TODO Link internally -->
   <div class="px-2">
     <p>
       <b>tweetId</b> is a property of
